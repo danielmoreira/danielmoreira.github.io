@@ -105,14 +105,14 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;li&gt;10/29 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_17.pdf&#34;&gt;Iris Recog. II,&lt;/a&gt; Acquisition and enhancement.&lt;/li&gt;
 &lt;li&gt;11/03 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_18.pdf&#34;&gt;Iris Recog. III,&lt;/a&gt; Description and matching.&lt;/li&gt;
 &lt;li&gt;11/05 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_19.pdf&#34;&gt;4th Coding Class,&lt;/a&gt; Iris recognition.&lt;/li&gt;
-&lt;li&gt;11/10 - Other Traits, Alternative traits and Soft Biometrics.&lt;/li&gt;
-&lt;li&gt;11/12 - Multibiometrics, Data fusion.&lt;/li&gt;
-&lt;li&gt;11/17 - Feature Indexing, Index building and feature querying.&lt;/li&gt;
-&lt;li&gt;11/19 - 1st Invited Talk, &lt;em&gt;More soon&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;11/24 - 2nd Invited Talk, &lt;em&gt;More soon&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;11/10 - &lt;a href=&#34;https://ieeexplore.ieee.org/document/8658238&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Reading Activity,&lt;/a&gt; &lt;em&gt;No sync class&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;11/12 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_20.pdf&#34;&gt;Other Traits,&lt;/a&gt; Alternative traits and Soft Biometrics.&lt;/li&gt;
+&lt;li&gt;11/17 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_21.pdf&#34;&gt;Multibiometrics,&lt;/a&gt; Data fusion.&lt;/li&gt;
+&lt;li&gt;11/19 - Feature Indexing, Index building and feature querying.&lt;/li&gt;
+&lt;li&gt;11/24 - &lt;a href=&#34;#nobrega&#34;&gt;1st Invited Talk&lt;/a&gt;, Mr. André Nóbrega.&lt;/li&gt;
 &lt;li&gt;11/26 - &lt;strong&gt;Thanksgiving&lt;/strong&gt;, &lt;em&gt;No classes&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;12/01 - Project Presentations I, &lt;em&gt;Show time&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;12/03 - Project Presentations II, &lt;em&gt;Show time&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;12/01 - Project Presentations, &lt;em&gt;Show time&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;12/03 - &lt;a href=&#34;#dbacic&#34;&gt;2nd Invited Talk&lt;/a&gt;, Dr. Dinko Bačić.&lt;/li&gt;
 &lt;li&gt;12/08 - Final Exam, &lt;em&gt;More soon&lt;/em&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;!-- * 08/25 - [Syllabus](/teaching/biometrics-aut25/slides/lecture_01.pdf), Course details.
@@ -159,13 +159,13 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;li&gt;&lt;del&gt;10/06 - Fall Break, no classes.&lt;/del&gt;&lt;/li&gt;
 &lt;li&gt;&lt;del&gt;10/20 - 2nd Assignment due date.&lt;/del&gt;&lt;/li&gt;
 &lt;li&gt;&lt;del&gt;10/22 - 3rd Coding Class, bring your laptops.&lt;/del&gt;&lt;/li&gt;
-&lt;li&gt;11/05 - 4th Coding Class, bring your laptops.&lt;/li&gt;
-&lt;li&gt;11/15 - 3rd assignment due date.&lt;/li&gt;
-&lt;li&gt;11/19 - 1st Invited Talk.&lt;/li&gt;
-&lt;li&gt;11/24 - 2nd Invited Talk.&lt;/li&gt;
+&lt;li&gt;&lt;del&gt;11/05 - 4th Coding Class, bring your laptops.&lt;/del&gt;&lt;/li&gt;
+&lt;li&gt;&lt;del&gt;11/15 - 3rd assignment due date.&lt;/del&gt;&lt;/li&gt;
+&lt;li&gt;11/24 - 1st Invited Talk.&lt;/li&gt;
 &lt;li&gt;11/26 - Thanksgiving, no classes.&lt;/li&gt;
-&lt;li&gt;12/01 - Project Presentations I.&lt;/li&gt;
-&lt;li&gt;12/03 - Project Presentations II.&lt;/li&gt;
+&lt;li&gt;12/01 - Project Presentations.&lt;/li&gt;
+&lt;li&gt;12/03 - 2nd Invited Talk.&lt;/li&gt;
+&lt;li&gt;12/06 - 4th assignment due date.&lt;/li&gt;
 &lt;li&gt;12/08 - Final Exam.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;!-- * ~~09/03 - Reading Activity, no sync class, Prof. Moreira&#39;s [plenary talk](https://peerreviewcongress.org/peer-review-congress-2025-program/).~~
@@ -193,26 +193,115 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;li&gt;&lt;a href=&#34;https://colab.research.google.com/drive/1Nmzh9a4Vn6r7r8kG30KxHJRZ3U7PwLG5?usp=sharing&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Notebook 4&lt;/a&gt;, Iris recognition.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
-&lt;!-- &lt;a name=&#34;dbacic&#34;&gt;&lt;/a&gt; --&gt;
+&lt;p&gt;&lt;a name=&#34;nobrega&#34;&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id=&#34;invited-talks&#34;&gt;Invited Talks&lt;/h2&gt;
-&lt;p&gt;&lt;em&gt;Information about the two talks will be added here as soon as they are settled.&lt;/em&gt;&lt;/p&gt;
-&lt;!--
-|                               |                                                                                                                                                               |
-|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Dr. Dinko Bačić](bacic.jpg) | [Dr. Dinko Bačić](https://www.luc.edu/quinlan/faculty/dinkobai.shtml)&lt;/br&gt; Associate Professor&lt;/br&gt; Quinlan School of Business&lt;/br&gt; Loyola University Chicago |
+&lt;!-- *Information about the two talks will be added here as soon as they are settled.* --&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;
 
-|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| &lt;b&gt;Learning Through Knowledge Creation: The Transformative Power of Biometric Research in Business Education&lt;/b&gt;&lt;/br&gt;&lt;/br&gt; At Quinlan School of Business (Loyola University Chicago), embedding hands-on biometric research through the **UX &amp; Biometrics Lab** into the curriculum has transformed both student learning and scholarly impact. Students actively create knowledge by designing and conducting experiments that have led to journal publications, conference proceedings, and international presentations. This presentation introduces basic biometric equipment and respective data, and highlights sample research created in this environment, including studies on smartphone decision-making under information overload, profanity in lectures, subtitles in streaming, gendered marketing, misinformation moderation, persuasive data visualizations, deepfake detection, sports excitement, and workplace disruptions. &lt;a name=&#34;aczajka&#34;&gt;&lt;/a&gt; |
 
-|                                |                                                                                                                                                                               |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Dr. Adam Czajka](czajka.jpg) | [Dr. Adam Czajka](https://engineering.nd.edu/faculty/adam-czajka/)&lt;/br&gt; Associate Professor&lt;/br&gt; Department of Computer Science and Engineering&lt;/br&gt; University of Notre Dame |
 
-|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| &lt;b&gt;From Cradle to Grave Biometrics: Forensic Iris Recognition&lt;/b&gt;&lt;/br&gt;&lt;/br&gt; Hollywood&#39;s favorite biometric attack often involves an eye plucked from its socket and presented on a stick to an iris camera. But... can this attack actually succeed in reality? Can we use iris patterns to recognize humans after death? And if so, how long after death is this possible? Looking at the other end of life: can we apply iris recognition for newborns? Can we learn from human experts to develop iris recognition and presentation attack detection methods that generalize well to unseen data? Can we synthesize realistically-looking irises of non-existent identities and condition these models with specific anomalies to assist forensic experts in their work? Join Adam on a fascinating biometric journey that starts at birth and ends after death. Along the way, we&#39;ll try to find answers to the above questions, supported by the latest research advancements in forensic iris recognition.  |
---&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Mr. André Nóbrega&#34; srcset=&#34;
+               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_c1e22b100a512eae5330ad3cbc97e190.webp 400w,
+               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_84d7afbd93a09e0aa2b00752c1ce8dae.webp 760w,
+               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_1200x1200_fit_q90_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_c1e22b100a512eae5330ad3cbc97e190.webp&#34;
+               width=&#34;100&#34;
+               height=&#34;120&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/td&gt;
+&lt;td&gt;&lt;a href=&#34;https://www.linkedin.com/in/andr%C3%A9-n%C3%B3brega-57a7a6206/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mr. André Nóbrega&lt;/a&gt;&lt;/br&gt; Research Manager&lt;/br&gt; Griaule LTDA&lt;/br&gt; Campinas, SP, Brazil&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;b&gt;Challenges of Latent Fingerprint Recognition&lt;/b&gt;&lt;/br&gt;&lt;/br&gt; A burglar brushes a window frame; hours later, an investigator lifts a faint, partial, smudged print from it. That latent fingerprint may be the only lead in the case — but whose is it? The print is searched against a database of millions of people, and a forensic examiner will review only the few candidates the computer ranks at the top. If the burglar is not among them, the lead is lost. Textbook fingerprint recognition, built for clean and complete impressions, often fails on marks like this one. In this talk, we will see what it takes to do better: enhancing the ridges hidden in the smudge, learning local representations that describe each minutia and its surroundings, and matching by combining those descriptions with the geometry of how the minutiae are spread across the finger. Finally, we will see how global representations make the search fast enough for millions of records. &lt;a name=&#34;bacic&#34;&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Dr. Dinko Bačić&#34; srcset=&#34;
+               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6676f65cc591af95abe1965042553837.webp 400w,
+               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_7e338d2eb2ae7e53b52a7b5dd87d9458.webp 760w,
+               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_1200x1200_fit_q90_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6676f65cc591af95abe1965042553837.webp&#34;
+               width=&#34;100&#34;
+               height=&#34;120&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/td&gt;
+&lt;td&gt;&lt;a href=&#34;https://www.luc.edu/quinlan/faculty/dinkobai.shtml&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Dr. Dinko Bačić&lt;/a&gt;&lt;/br&gt; Associate Professor&lt;/br&gt; Quinlan School of Business&lt;/br&gt; Loyola University Chicago&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;b&gt;Learning Through Knowledge Creation: The Transformative Power of Biometric Research in Business Education&lt;/b&gt;&lt;/br&gt;&lt;/br&gt; At Quinlan School of Business (Loyola University Chicago), embedding hands-on biometric research through the &lt;strong&gt;UX &amp;amp; Biometrics Lab&lt;/strong&gt; into the curriculum has transformed both student learning and scholarly impact. Students actively create knowledge by designing and conducting experiments that have led to journal publications, conference proceedings, and international presentations. This presentation introduces basic biometric equipment and respective data, and highlights sample research created in this environment, including studies on smartphone decision-making under information overload, profanity in lectures, subtitles in streaming, gendered marketing, misinformation moderation, persuasive data visualizations, deepfake detection, sports excitement, and workplace disruptions.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;grading&#34;&gt;Grading&lt;/h2&gt;
 &lt;table&gt;
@@ -304,6 +393,7 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;li&gt;&lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/assignments/assignment_1.pdf&#34;&gt;Assignment 1&lt;/a&gt;, &lt;a href=&#34;https://tinyurl.com/yzewsd94&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;data&lt;/a&gt;. &lt;!-- [good answers](/teaching/biometrics-aut25/assignments/assign_01_answers.pdf). --&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/assignments/assignment_2.pdf&#34;&gt;Assignment 2&lt;/a&gt;, &lt;a href=&#34;https://tinyurl.com/y8ddwj85&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;data&lt;/a&gt;. &lt;!-- [good answers](/teaching/biometrics-aut25/assignments/assign_01_answers.pdf). --&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/assignments/assignment_3.pdf&#34;&gt;Assignment 3&lt;/a&gt;, &lt;a href=&#34;https://tinyurl.com/4bwsx53m&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;data&lt;/a&gt;. &lt;!-- [good answers](/teaching/biometrics-aut25/assignments/assign_01_answers.pdf). --&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/assignments/assignment_4.pdf&#34;&gt;Assignment 4&lt;/a&gt;, &lt;a href=&#34;https://tinyurl.com/5bdevtfn&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;data&lt;/a&gt;. &lt;!-- [good answers](/teaching/biometrics-aut25/assignments/assign_04_answers.pdf). --&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;!-- * [Assignment 1](/teaching/biometrics-aut25/assignments/assignment_01.pdf), [data](https://tinyurl.com/yzewsd94), [good answers](/teaching/biometrics-aut25/assignments/assign_01_answers.pdf).
 * [Assignment 2](/teaching/biometrics-aut25/assignments/assignment_02.pdf), [data](https://tinyurl.com/mr5c5ajf), [good answers](/teaching/biometrics-aut25/assignments/assign_02_answers.pdf).
