@@ -108,7 +108,7 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;li&gt;11/10 - &lt;a href=&#34;https://ieeexplore.ieee.org/document/8658238&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Reading Activity,&lt;/a&gt; &lt;em&gt;No sync class&lt;/em&gt;.&lt;/li&gt;
 &lt;li&gt;11/12 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_20.pdf&#34;&gt;Other Traits,&lt;/a&gt; Alternative traits and Soft Biometrics.&lt;/li&gt;
 &lt;li&gt;11/17 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_21.pdf&#34;&gt;Multibiometrics,&lt;/a&gt; Data fusion.&lt;/li&gt;
-&lt;li&gt;11/19 - Feature Indexing, Index building and feature querying.&lt;/li&gt;
+&lt;li&gt;11/19 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_22.pdf&#34;&gt;Feature Indexing,&lt;/a&gt; Index building and feature querying.&lt;/li&gt;
 &lt;li&gt;11/24 - &lt;a href=&#34;#nobrega&#34;&gt;1st Invited Talk&lt;/a&gt;, Mr. André Nóbrega.&lt;/li&gt;
 &lt;li&gt;11/26 - &lt;strong&gt;Thanksgiving&lt;/strong&gt;, &lt;em&gt;No classes&lt;/em&gt;.&lt;/li&gt;
 &lt;li&gt;12/01 - Project Presentations, &lt;em&gt;Show time&lt;/em&gt;.&lt;/li&gt;
@@ -224,10 +224,10 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;figure  &gt;
   &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Mr. André Nóbrega&#34; srcset=&#34;
-               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_c1e22b100a512eae5330ad3cbc97e190.webp 400w,
-               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_84d7afbd93a09e0aa2b00752c1ce8dae.webp 760w,
+               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_79d74d3489eb37fb54740e86bcb7f500.webp 400w,
+               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_48e5c6d9571135cd462e71f5f6b403bc.webp 760w,
                /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_1200x1200_fit_q90_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_c1e22b100a512eae5330ad3cbc97e190.webp&#34;
+               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_79d74d3489eb37fb54740e86bcb7f500.webp&#34;
                width=&#34;100&#34;
                height=&#34;120&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -245,7 +245,7 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;/thead&gt;
 &lt;tbody&gt;
 &lt;tr&gt;
-&lt;td&gt;&lt;b&gt;Challenges of Latent Fingerprint Recognition&lt;/b&gt;&lt;/br&gt;&lt;/br&gt; A burglar brushes a window frame; hours later, an investigator lifts a faint, partial, smudged print from it. That latent fingerprint may be the only lead in the case — but whose is it? The print is searched against a database of millions of people, and a forensic examiner will review only the few candidates the computer ranks at the top. If the burglar is not among them, the lead is lost. Textbook fingerprint recognition, built for clean and complete impressions, often fails on marks like this one. In this talk, we will see what it takes to do better: enhancing the ridges hidden in the smudge, learning local representations that describe each minutia and its surroundings, and matching by combining those descriptions with the geometry of how the minutiae are spread across the finger. Finally, we will see how global representations make the search fast enough for millions of records. &lt;a name=&#34;bacic&#34;&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;b&gt;Challenges of Latent Fingerprint Recognition&lt;/b&gt;&lt;/br&gt;&lt;/br&gt; A burglar brushes a window frame; hours later, an investigator lifts a faint, partial, smudged print from it. That latent fingerprint may be the only lead in the case — but whose is it? The print is searched against a database of millions of people, and a forensic examiner will review only the few candidates the computer ranks at the top. If the burglar is not among them, the lead is lost. Textbook fingerprint recognition, built for clean and complete impressions, often fails on marks like this one. In this talk, we will see what it takes to do better: enhancing the ridges hidden in the smudge, learning local representations that describe each minutia and its surroundings, and matching by combining those descriptions with the geometry of how the minutiae are spread across the finger. Finally, we will see how global representations make the search fast enough for millions of records. &lt;a name=&#34;dbacic&#34;&gt;&lt;/a&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
@@ -277,10 +277,10 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;figure  &gt;
   &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Dr. Dinko Bačić&#34; srcset=&#34;
-               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6676f65cc591af95abe1965042553837.webp 400w,
-               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_7e338d2eb2ae7e53b52a7b5dd87d9458.webp 760w,
+               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6dbb6f32b95cfaf9362ed06e3e38ada0.webp 400w,
+               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_79f5d5a9444258ed144bf25db2323237.webp 760w,
                /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_1200x1200_fit_q90_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6676f65cc591af95abe1965042553837.webp&#34;
+               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6dbb6f32b95cfaf9362ed06e3e38ada0.webp&#34;
                width=&#34;100&#34;
                height=&#34;120&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
