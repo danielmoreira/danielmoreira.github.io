@@ -111,7 +111,7 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;li&gt;11/19 - &lt;a href=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/slides/lecture_22.pdf&#34;&gt;Feature Indexing,&lt;/a&gt; Index building and feature querying.&lt;/li&gt;
 &lt;li&gt;11/24 - &lt;a href=&#34;#nobrega&#34;&gt;1st Invited Talk&lt;/a&gt;, Mr. André Nóbrega.&lt;/li&gt;
 &lt;li&gt;11/26 - &lt;strong&gt;Thanksgiving&lt;/strong&gt;, &lt;em&gt;No classes&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;12/01 - Project Presentations, &lt;em&gt;Show time&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;12/01 - &lt;a href=&#34;#project&#34;&gt;Project Presentations&lt;/a&gt;, &lt;em&gt;Show time&lt;/em&gt;.&lt;/li&gt;
 &lt;li&gt;12/03 - &lt;a href=&#34;#dbacic&#34;&gt;2nd Invited Talk&lt;/a&gt;, Dr. Dinko Bačić.&lt;/li&gt;
 &lt;li&gt;12/08 - Final Exam, &lt;em&gt;More soon&lt;/em&gt;.&lt;/li&gt;
 &lt;/ul&gt;
@@ -161,9 +161,9 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;li&gt;&lt;del&gt;10/22 - 3rd Coding Class, bring your laptops.&lt;/del&gt;&lt;/li&gt;
 &lt;li&gt;&lt;del&gt;11/05 - 4th Coding Class, bring your laptops.&lt;/del&gt;&lt;/li&gt;
 &lt;li&gt;&lt;del&gt;11/15 - 3rd assignment due date.&lt;/del&gt;&lt;/li&gt;
-&lt;li&gt;11/24 - 1st Invited Talk.&lt;/li&gt;
-&lt;li&gt;11/26 - Thanksgiving, no classes.&lt;/li&gt;
-&lt;li&gt;12/01 - Project Presentations.&lt;/li&gt;
+&lt;li&gt;&lt;del&gt;11/24 - 1st Invited Talk.&lt;/del&gt;&lt;/li&gt;
+&lt;li&gt;&lt;del&gt;11/26 - Thanksgiving, no classes.&lt;/del&gt;&lt;/li&gt;
+&lt;li&gt;&lt;del&gt;12/01 - Project Presentations.&lt;/del&gt;&lt;/li&gt;
 &lt;li&gt;12/03 - 2nd Invited Talk.&lt;/li&gt;
 &lt;li&gt;12/06 - 4th assignment due date.&lt;/li&gt;
 &lt;li&gt;12/08 - Final Exam.&lt;/li&gt;
@@ -224,10 +224,10 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;figure  &gt;
   &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Mr. André Nóbrega&#34; srcset=&#34;
-               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_79d74d3489eb37fb54740e86bcb7f500.webp 400w,
+               /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_79adb4c9cc195068c2d5c20280f7305c.webp 400w,
                /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_48e5c6d9571135cd462e71f5f6b403bc.webp 760w,
                /teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_1200x1200_fit_q90_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_79d74d3489eb37fb54740e86bcb7f500.webp&#34;
+               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/nobrega_hud84a6a70cffb4a5e331d964848741628_5485_79adb4c9cc195068c2d5c20280f7305c.webp&#34;
                width=&#34;100&#34;
                height=&#34;120&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -277,10 +277,10 @@ This course and its materials are also available in &lt;a href=&#34;https://saka
 &lt;figure  &gt;
   &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Dr. Dinko Bačić&#34; srcset=&#34;
-               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6dbb6f32b95cfaf9362ed06e3e38ada0.webp 400w,
+               /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_3732059db113db92002bbe40660a2e41.webp 400w,
                /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_79f5d5a9444258ed144bf25db2323237.webp 760w,
                /teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_1200x1200_fit_q90_h2_lanczos.webp 1200w&#34;
-               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_6dbb6f32b95cfaf9362ed06e3e38ada0.webp&#34;
+               src=&#34;https://danielmoreira.github.io/teaching/biometrics-aut26/bacic_hu5e9a2c76748abdf7f861240e1c1f2200_5010_3732059db113db92002bbe40660a2e41.webp&#34;
                width=&#34;100&#34;
                height=&#34;120&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -443,31 +443,37 @@ temporary grade of Incomplete (&amp;ldquo;I&amp;rdquo;) may be the appropriate o
 &lt;li&gt;Discussion about the ethical aspects of Biometrics and surveillance.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/blockquote&gt;
-&lt;!-- *Chosen Topics*
-
-| Team          | Topic                                                                                 |
-|---------------|---------------------------------------------------------------------------------------|
-| Team 1 &amp;emsp; | The Impact of Being Identified Online                                                 |
-| Team 2        | Ethical Implications of Biometrics and Surveillance: Balancing Security and Privacy   |
-| Team 3        | Ethics of Surveillance in Public Spaces                                               |
-| Team 4        | Are EMG Signals Unique Enough for Person Identification?                              |
-| Team 5        | Technical and Ethical Implications of Subdermal Microchip Implants for Identification |
-| Team 6        | Fingerprint Spoofing                                                                  |
-| Team 7        | Gait Recognition                                                                      |
-| Team 8        | Biometric Contracts: Consent Mechanisms for Biometric Data Usage                      |
-| Team 9        | Password Keystroke Dynamics                                                           |
---&gt;
-&lt;!--
-*Chosen Topics*
-
-| Team          | Topic                                       | Presentation                                          |
-|---------------|---------------------------------------------|-------------------------------------------------------|
-| Team 1 &amp;emsp; | Disrupting Facial Recognition               | [slides](/teaching/biometrics-aut24/slides/pres1.pdf) |
-| Team 2        | Facial Presentation Attack Detection &amp;emsp; | [slides](/teaching/biometrics-aut24/slides/pres2.pdf) |
-| Team 3        | Covert Biometrics                           | [slides](/teaching/biometrics-aut24/slides/pres3.pdf) |
-| Team 4        | MacOS Fingerprint Attack                    | [slides](/teaching/biometrics-aut24/slides/pres4.pdf) |
---&gt;
-&lt;!-- &lt;a name=&#34;part&#34;&gt;&lt;/a&gt; --&gt;
+&lt;p&gt;&lt;em&gt;Chosen Topics&lt;/em&gt;&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Team&lt;/th&gt;
+&lt;th&gt;Topic&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Team 1  &lt;/td&gt;
+&lt;td&gt;YuNet- and SFace-based Face Recognition&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Team 2&lt;/td&gt;
+&lt;td&gt;Automatic Classroom Check-in System&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Team 3&lt;/td&gt;
+&lt;td&gt;Ultrasonic Biometric Sensing&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Team 4&lt;/td&gt;
+&lt;td&gt;DeepFake Detection Using ArcFace&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Team 5&lt;/td&gt;
+&lt;td&gt;FaceGuard: Thermal-cam-based Anti-spoofing&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
 &lt;h3 id=&#34;participation&#34;&gt;Participation&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;Class Attendance: every presence counts.&lt;/li&gt;
